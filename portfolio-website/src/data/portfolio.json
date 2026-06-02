@@ -1,0 +1,54 @@
+{
+  "projects": [
+    {
+      "title": "Project One",
+      "description": "A brief description of Project One.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://github.com/yourusername/project-one",
+      "liveDemo": "https://yourusername.github.io/project-one"
+    },
+    {
+      "title": "Project Two",
+      "description": "A brief description of Project Two.",
+      "technologies": ["React", "Node.js"],
+      "link": "https://github.com/yourusername/project-two",
+      "liveDemo": "https://yourusername.github.io/project-two"
+    },
+    {
+      "title": "Project Three",
+      "description": "A brief description of Project Three.",
+      "technologies": ["Python", "Flask"],
+      "link": "https://github.com/yourusername/project-three",
+      "liveDemo": "https://yourusername.github.io/project-three"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Python",
+    "Flask"
+  ],
+  "experiences": [
+    {
+      "jobTitle": "Web Developer",
+      "company": "Company Name",
+      "duration": "Jan 2020 - Present",
+      "responsibilities": [
+        "Developed and maintained web applications.",
+        "Collaborated with designers and backend developers."
+      ]
+    },
+    {
+      "jobTitle": "Intern",
+      "company": "Another Company",
+      "duration": "Jun 2019 - Dec 2019",
+      "responsibilities": [
+        "Assisted in the development of web projects.",
+        "Learned about front-end and back-end technologies."
+      ]
+    }
+  ]
+}
