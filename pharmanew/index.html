@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthNest - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <nav class="navbar container">
+    <a class="logo" href="index.html">HealthNest</a>
+
+    <form class="search-wrap" action="medicines.html" method="get" role="search">
+      <label class="sr-only" for="global-search">Search medicines</label>
+      <input id="global-search" name="q" type="search" placeholder="Search medicines and healthcare products..." />
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="nav-actions">
+      <a href="medicines.html">Medicines</a>
+      <a href="lab-tests.html">Lab Tests</a>
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="cart.html" class="cart-link" aria-label="Cart">
+        Cart <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="category-bar">
+    <div class="container category-list">
+      <a href="medicines.html?category=Pain Relief">Pain Relief</a>
+      <a href="medicines.html?category=Vitamins">Vitamins</a>
+      <a href="medicines.html?category=Diabetes">Diabetes Care</a>
+      <a href="medicines.html?category=Skin Care">Skin Care</a>
+      <a href="medicines.html?category=Digestive">Digestive Care</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="hero-tag">Your trusted healthcare partner</p>
+        <h1>Medicines, Lab Tests & Wellness Delivered to Your Doorstep</h1>
+        <p>Order medicines, book affordable lab tests, and consult professionals with a simple and secure experience.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="medicines.html">Order Medicines</a>
+          <a class="btn btn-light" href="lab-tests.html">Book Lab Tests</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=900&q=80" alt="Healthcare essentials" />
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Quick Actions</h2>
+    <div class="quick-actions">
+      <a class="card action-card" href="medicines.html">
+        <h3>Order Medicines</h3>
+        <p>Get genuine products with fast delivery options.</p>
+      </a>
+      <a class="card action-card" href="lab-tests.html">
+        <h3>Lab Tests</h3>
+        <p>Book health packages with home sample collection.</p>
+      </a>
+      <a class="card action-card" href="login.html">
+        <h3>Consult Doctor</h3>
+        <p>Connect with healthcare experts (UI placeholder).</p>
+      </a>
+      <a class="card action-card" href="medicines.html?category=Wellness">
+        <h3>Healthcare Products</h3>
+        <p>Explore wellness and daily care essentials.</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Offers Just for You</h2>
+    <div class="offers-grid">
+      <article class="card offer">
+        <h3>Flat 20% Off</h3>
+        <p>On first medicine order above ₹499</p>
+        <small>Use code: FIRST20</small>
+      </article>
+      <article class="card offer">
+        <h3>Up to 30% Off</h3>
+        <p>On selected wellness products</p>
+        <small>Limited time offer</small>
+      </article>
+      <article class="card offer">
+        <h3>Save ₹250</h3>
+        <p>On full body checkup packages</p>
+        <small>Code: HEALTH250</small>
+      </article>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>Popular Medicines</h2>
+    <div id="popular-products" class="product-grid"></div>
+  </section>
+
+  <section class="container section">
+    <h2>Shop by Categories</h2>
+    <div class="categories-grid">
+      <a href="medicines.html?category=Pain Relief" class="card category-pill">Pain Relief</a>
+      <a href="medicines.html?category=Vitamins" class="card category-pill">Vitamins</a>
+      <a href="medicines.html?category=Diabetes" class="card category-pill">Diabetes Care</a>
+      <a href="medicines.html?category=Skin Care" class="card category-pill">Skin Care</a>
+      <a href="medicines.html?category=Digestive" class="card category-pill">Digestive Care</a>
+      <a href="medicines.html?category=Wellness" class="card category-pill">Wellness</a>
+    </div>
+  </section>
+
+  <section class="container section">
+    <h2>How It Works</h2>
+    <div class="how-grid">
+      <article class="card">
+        <h3>1. Search & Select</h3>
+        <p>Find medicines or health packages from curated lists.</p>
+      </article>
+      <article class="card">
+        <h3>2. Add Details</h3>
+        <p>Upload prescription for restricted medicines where needed.</p>
+      </article>
+      <article class="card">
+        <h3>3. Fast Delivery</h3>
+        <p>Get doorstep delivery and timely order updates.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="container section trusted-row">
+    <article class="card">
+      <h3>Trusted by Customers</h3>
+      <p>Rated highly for service quality and product authenticity.</p>
+    </article>
+    <article class="card">
+      <h3>Fast Delivery</h3>
+      <p>Quick dispatch and same-day/next-day options in many areas.</p>
+    </article>
+  </section>
+
+  <section class="container section">
+    <h2>What Customers Say</h2>
+    <div class="testimonials-grid">
+      <article class="card">
+        <p>"Very smooth ordering process and on-time delivery."</p>
+        <h4>- Priya S.</h4>
+      </article>
+      <article class="card">
+        <p>"Lab test booking was simple, and reports were clear."</p>
+        <h4>- Rahul K.</h4>
+      </article>
+      <article class="card">
+        <p>"Clean UI and easy for my parents to use too."</p>
+        <h4>- Meena A.</h4>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>HealthNest</h3>
+      <p>Your healthcare companion for medicines, diagnostics, and wellness.</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="medicines.html">Medicines</a></li>
+        <li><a href="lab-tests.html">Lab Tests</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>Email: support@healthnest.com</p>
+      <p>Phone: +91 90000 00000</p>
+    </div>
+    <div>
+      <h4>Get the App</h4>
+      <p>Download our mobile app for a faster experience.</p>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

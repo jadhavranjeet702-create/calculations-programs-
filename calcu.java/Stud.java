@@ -52,7 +52,7 @@ public class Stud {
         switch (choice) 
         {
             case 1:
-                System.out.println(" inter student name");
+                System.out.println(" enter student name");
                 this.name= scan.next();
                 break;
         

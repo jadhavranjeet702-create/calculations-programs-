@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthNest - Login</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<header class="site-header">
+    <nav class="navbar container">
+        <a class="logo" href="index.html">HealthNest</a>
+        <div class="nav-actions">
+            <a href="medicines.html">Medicines</a>
+            <a href="lab-tests.html">Lab Tests</a>
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-count">0</span></a>
+        </div>
+    </nav>
+</header>
+
+<main class="container section">
+    <div class="auth-card card">
+        <h1>Login / Signup</h1>
+        <p>This is a frontend-only form UI. No backend connected.</p>
+
+        <form class="auth-form" onsubmit="event.preventDefault(); showToast('Logged in (UI only)');">
+            <label for="email">Email</label>
+            <input id="email" type="email" required placeholder="you@example.com" />
+
+            <label for="password">Password</label>
+            <input id="password" type="password" required placeholder="Enter password" />
+
+            <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+
+        <hr />
+
+        <form class="auth-form" onsubmit="event.preventDefault(); showToast('Signup successful (UI only)');">
+            <label for="name">Full Name</label>
+            <input id="name" type="text" required placeholder="Your name" />
+
+            <label for="new-email">Email</label>
+            <input id="new-email" type="email" required placeholder="you@example.com" />
+
+            <label for="new-password">Create Password</label>
+            <input id="new-password" type="password" required placeholder="Create password" />
+
+            <button type="submit" class="btn btn-outline">Create Account</button>
+        </form>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-mini">
+        <p>© 2026 HealthNest. All rights reserved.</p>
+    </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+</body>
+</html>
